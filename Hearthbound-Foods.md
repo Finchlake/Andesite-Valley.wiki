@@ -11,4 +11,5 @@ Cheese is undeniably the easiest the get, but the longest to process. To start, 
 Maple Syrup messes with automation a lot because of the use tappers and bottles, let's get through all the steps. First you would need a tapper, crafted from sticks and copper ingots, and access to maple trees. Once you've got that covered you can place the tappers on maple log's bark. Take notice that having more than one tapper placed on a single log block, heavily slows down the syrup collection. To start collecting the syrup, simply put a glass bottle into the tapper and wait! The syrup should be ready after a few minutes.
 ### Tea
 Tea is definitely the most demanded ingredient, as the [lavender gate's](url) guests would often ask for some specific tea type along with their food, and it's refining process is also filled with a lot of branches. It could sometimes be a bit confusing so let's break the tea production into simple steps.
-* 
+- Find the tea bushes. They are easily found in the wild bushes mixed up with other crops.
+- Place down the bushes, and once they are ready for harvest, hold the right click on them with an empty hand to start plucking the leaves. Tea leaves need good care!
