@@ -11,8 +11,14 @@ Cheese is undeniably the easiest the get, but the longest to process. To start, 
 Maple Syrup messes with automation a lot because of the use tappers and bottles, let's get through all the steps. First you would need a tapper, crafted from sticks and copper ingots, and access to maple trees. Once you've got that covered you can place the tappers on maple log's bark. Take notice that having more than one tapper placed on a single log block, heavily slows down the syrup collection. To start collecting the syrup, simply put a glass bottle into the tapper and wait! The syrup should be ready after a few minutes.
 ### Tea
 Tea is definitely the most demanded ingredient, as the [lavender gate's](url) guests would often ask for some specific tea type along with their food, and it's refining process is also filled with a lot of branches. It could sometimes be a bit confusing so let's break the tea production into simple steps.
-- Find the tea bushes. They are easily found in the wild bushes mixed up with other crops.
-- Place down the bushes, and once they are ready for harvest, hold the right click on them with an empty hand to start plucking the leaves. Tea leaves need good care!
-- Upon obtaining the leaves, branching choices in drying on a [tea rack](url) start to appear, and choosing different ones could lead you into obtaining different tea types.
+Find the tea bushes. They are easily found in the wild bushes mixed up with other crops.
+Place down the bushes, and once they are ready for harvest, hold the right click on them with an empty hand to start plucking the leaves. Tea leaves need good care!
+Upon obtaining the leaves, branching choices in drying on a [tea rack](url) start to appear, and choosing different ones could lead you into obtaining different tea types.
 
- While it is advised to experiment and find out for yourself what drying procedures result in which types, you might just not be into guessing, so here's the whole list!
+Here are the procedures that can be done with the tea leaves on a tea rack:
+- Drying - Simply placing the leaves on a tea rack without additional conditions. Best way to ensure regular drying is blocking the sun access, no campfire under the rack and no water under the rack.
+- Campfire drying - Placing the leaves on a tea rack with a campfire under it. Best way to ensure campfire drying is blocking the sun access. 
+- Rolling - Crouching, holding the leaves in your main hand and a stick in your off hand, holding the right click.
+
+
+While it is advised to experiment and find out for yourself what drying procedures result in which types, you might just not be into guessing, so here's the whole list!
