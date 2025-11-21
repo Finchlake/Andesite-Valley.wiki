@@ -14,4 +14,4 @@ Tea is definitely the most demanded ingredient, as the [lavender gate's](url) gu
 - Find the tea bushes. They are easily found in the wild bushes mixed up with other crops.
 - Place down the bushes, and once they are ready for harvest, hold the right click on them with an empty hand to start plucking the leaves. Tea leaves need good care!
 - Upon obtaining the leaves, branching choices in drying start to appear, and choosing different ones could lead you into obtaining different tea types. While it is advised to experiment and find out for yourself what drying procedures result in which types, you might just not be into guessing, so here's the whole list!
-- - White tea -
+-- White tea
