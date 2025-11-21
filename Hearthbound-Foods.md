@@ -1,7 +1,9 @@
 # Hearthbound Foods
-And sometimes related to as "highly demanded foods", are 3 food items that are added in Hearthbound: Cinnamon, Cheese and Maple Syrup.
+And sometimes related to as "highly demanded foods", are 4 food items that are added in Hearthbound: Cinnamon, Cheese, Maple Syrup and Tea.
 
 Those items use chances are heavily increased in the [lavender mists](url), and combined with their obtain methods that are usually tough to automate, it makes these items a good trading ground for players.
 
 ### Cinnamon
 Cinnamon trees could be found in jungle environments, from where they could be easily brought back home. In order to obtain the sought after cinnamon powder, you have to regularly stripe the cinnamon bark off with an axe, and grind it in the mortar and pestle. However, if your yield demands are high, take notice of the cinnamon log's unusual growth stages. When reaching the stage in which the cinnamon bark is ready for stripping, the log could still ripen further. The longer it stays unbothered in this stage, the longer it will take for the bark to grow back after stripping. So if your cinnamon needs are very high and you want to assure the quicker growth time, make sure you harvest the bark when it's fresh, as soon as it's ready.
+### Cheese
+Cheese is undeniably the easiest the get, but the longest to process. To start, simply cook some milk in a cooking pot to get the mounds, and place them down to age. You can place up to 4 mounds on a single block and it won't affect the aging time in any way. Aging takes time, and I mean a lot of time. While planning to make cheese it is advised to build a hands off area for cheese to age, make a good bunch of mounds to leave there and forget about them for some time. It's good to come back to a cellar full of cheese ready to harvest!
