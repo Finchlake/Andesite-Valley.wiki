@@ -17,4 +17,4 @@ Medieval hideaway, a perfect spot for building the most vanilla integrated style
 A port town, independent of other towns, and highly against any actions that affect the environment badly. Ships from their ports have direct winds that with ease could drag your ship towards Crestwaves, underwater, magical town, lived and prospered by corals.
 
 ### Gateway
-Optional town - focused around The Nether. In case where players would want to create a main central nether portal, away from everything else, The Gateway town would be a village town corrupted in the nether matter that sprawled out of the portal upon opening, and without mercy, continously infects nearby area.
+Optional town - focused around The Nether. In case where players would want to create a main central nether portal, away from everything else, The Gateway town would be a village town corrupted in the nether matter that sprawled out of the portal upon opening, and without mercy, continously infecting nearby area.
