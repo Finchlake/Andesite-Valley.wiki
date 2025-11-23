@@ -6,3 +6,7 @@ Upon placing down the lavender gate, it will search a free spot above it to summ
 
 ### Trader Mist
 It's a specialized, invisible block that acts as a way to populate the town and have villagers live in your buildings without a need to imprison them. Upon placement, trader mist will spawn a single villager that will be bound to the mist. If in any way that villager would get hurt, it would be healed back and teleported to the mist. Placing trader mists in the buildings you created is the best way to get [community influence points](url) from server admin.
+
+### Cooking tools
+There are 9 main cooking blocks: cooking pot, saucepan, skillet, kettle, cutting board, juicer, mortar and pestle, mixing bowl and oven.
+Every food item that could be requested by Fae Mites can be cooked with one of those items, so they are a necessary asset of every restaurant kitchen. Their use is simplified to the no GUI, rustic aesthetic. To cook food, simply search up the recipe in JEI, place required items on a tool and right click to confirm if any other action needs to be done. After some time, simply right click to pick up the items.
