@@ -1,0 +1,5 @@
+There is a special set of blocks in Hearthbound that allows for immersive city building and actually enables players to start building any economy at all.
+
+### Lavender Gate
+To create a lavender gate you will need blaze powder, so nether access with some initial exploration is required. In case you're not too fond of fighting blazes you can safely grind up some powder from nether warts in a mortar and pestle.
+Upon placing down the lavender gate, it will search a free spot above it to summon a Fae Mite, friendly creature from beyond that is your restaurant customer! The idea behind this placement is that you place lavender gates in your restaurant under the floor to let fae's spawn on your chairs. Fae mites spawn rate is not affected by prestige levels, gate acts independently from players.
