@@ -1,4 +1,3 @@
-# Hearthbound Foods
 And sometimes related to as "highly demanded foods", are 4 food items that are added in Hearthbound: Cinnamon, Cheese, Maple Syrup and Tea.
 
 Those items use chances are heavily increased in the [lavender gates](Hearthbound-Utility-Blocks), and combined with their obtain methods that are usually tough to automate, it makes these items a good trading ground for players.
