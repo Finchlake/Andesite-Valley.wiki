@@ -14,9 +14,9 @@ This stage of the game is the part where Andesite Valley truly shines, first coi
 Good mid-game goals:
 - Affecting your town infrastructure, placing down roads, buildings, structures and alike!
 - Obtaining a jetpack - it's really convenient.
-- Opening up a restaurant with [lavender gates](url).
+- Opening up a restaurant with [lavender gates](Hearthbound-Utility-Blocks).
 - Building up a shop and offering trades to other players.
-- Bringing the town into life with [trader mists](url).
+- Bringing the town into life with [trader mists](Hearthbound-Utility-Blocks).
 ### End-game
 While game is far from ending at that stage of course, after reaching that stage you could start to feel a need for maxing out, or turning a full focus on building. While there are a few additions that spruce up the end-game like [prestige levels](url) or [town community awards](url), this stage's main focus is on building.
 
