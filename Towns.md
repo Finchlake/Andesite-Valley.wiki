@@ -11,7 +11,7 @@ It's a post-modern, dystopian landscape town, highly affected by radiation and a
 Highly futuristic town, making use of many anti-gravity technology, all focused on buildings made in quartz, most of the colors seen being white, orange, yellow and purple.
 
 ### Farhelm
-Medieval hideaway, a perfect spot for building the most vanilla integrated style of medieval architecture, focused around basic kinetic technology and magic.
+Medieval hideaway, a perfect spot for building the most vanilla integrated style of medieval architecture, focused around basic kinetic technology, magic and dragons.
 
 ### Northcrest Port
 A port town, independent of other towns, and highly against any actions that affect the environment badly. Ships from their ports have a direct winds that with ease could drag your ship towards Crestwaves, underwater, magical town, lived and prospered by corals.
