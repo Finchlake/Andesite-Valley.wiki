@@ -9,4 +9,4 @@ It's a specialized, invisible block that acts as a way to populate the town and 
 
 ### Cooking tools
 There are 9 main cooking blocks: cooking pot, saucepan, skillet, kettle, cutting board, juicer, mortar and pestle, mixing bowl and oven.
-Every food item that could be requested by Fae Mites can be cooked with one of those items, so they are a necessary asset of every restaurant kitchen. Their use is simplified to the no GUI, rustic aesthetic. To cook food, simply search up the recipe in JEI, place required items on a tool and right click to confirm if any other action needs to be done. After some time, simply right click to pick up the items.
+Every food item that could be requested by Fae Mites can be cooked with one of those items, so they are a necessary asset of every restaurant kitchen. Their use is simplified to the no GUI, rustic aesthetic. To cook food, simply search up the recipe in JEI, place required items on a tool and right click to confirm if any other action needs to be done. After some time, right click to pick up the items.
