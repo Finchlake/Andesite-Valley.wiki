@@ -4,7 +4,7 @@ When starting the game, Andesite Valley's core gameplay doesn't stretch too far 
 Good early game goals:
 - Settle yourself a nice home in one of the [towns](towns).
 - If you are tech savvy, stock up on needed components.
-- Set up a farm for some highly demanded ingredients like [cinnamon](Hearthbound-Foods), [cheese](Hearthbound-Foods) or [maple syrup](Hearthbound-Foods).
+- Set up a farm for some highly demanded ingredients like [cinnamon](Hearthbound-Foods), [cheese](Hearthbound-Foods), [maple syrup](Hearthbound-Foods) or [Tea](Hearthbound-Foods)
 - Venture a bit into the vanilla progression, a nether portal, stocking up on resources.
 - If you consider opening a restaurant then it's a good idea to, well - build it!
 ### Mid-game
