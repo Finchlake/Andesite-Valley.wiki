@@ -13,7 +13,7 @@ Maple Syrup messes with automation a lot because of the use tappers and bottles,
 Tea is definitely the most demanded ingredient, as the [lavender gate's](url) guests would often ask for some specific tea type along with their food, and it's refining process is also filled with a lot of branches. It could sometimes be a bit confusing so let's break the tea production into simple steps.
 Find the tea bushes. They are easily found in the wild bushes mixed up with other crops.
 Place down the bushes, and once they are ready for harvest, hold the right click on them with an empty hand to start plucking the leaves. Tea leaves need good care!
-Upon obtaining the leaves, branching choices in drying on a [tea rack](url) start to appear, and choosing different ones could lead you into obtaining different tea types.
+Upon obtaining the leaves, branching choices in drying on a tea rack start to appear, and choosing different ones could lead you into obtaining different tea types.
 
 Here are the procedures that can be done with the tea leaves on a tea rack:
 - Drying - Simply placing the leaves on a tea rack without additional conditions. Best way to ensure regular drying is blocking the sun access, no campfire under the rack and no water under the rack.
@@ -25,4 +25,9 @@ Here are the procedures that can be done with the tea leaves on a tea rack:
 
 While it is advised to experiment and find out for yourself what drying procedures result in which types, you might just not be into guessing, so here's the whole list!
 
-- White Tea - Fresh leaves → 
+- White Tea - Fresh leaves → Drying → Right clicking the campfire.
+- Green Tea → Fresh leaves → Drying → Campfire drying → Right clicking the campfire.
+- Black Tea → Fresh leaves → Drying → Rolling → Drying → Right clicking the campfire.
+- Oolong Tea → Fresh leaves → Drying → Rolling → Drying → Campfire drying → Right clicking the campfire.
+- Yellow Tea → Fresh leaves → Drying → Campfire drying → Yellowing → Right clicking the campfire.
+- Red Tea → Fresh leaves → Drying → Campfire drying → Sun-drying → Fermenting → Right clicking the campfire.
