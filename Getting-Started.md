@@ -8,7 +8,7 @@ Good early game goals:
 - Venture a bit into the vanilla progression, a nether portal, stocking up on resources.
 - If you consider opening a restaurant then it's a good idea to, well - build it!
 ### Mid-game
-This stage of the game is the part where Andesite Valley truly shines, first coins start to enter the economy, bringing in the opportunity to open up a shop or start a restaurant! It is likely that someone would already rush for a dragon and offer some end items on sale, as well as any players that are managing their fresh restaurants would be in need of various plant variations and highly demanded ingredients.
+This stage of the game is the part where Andesite Valley truly shines, first coins start to enter the economy, bringing in the opportunity to open up a shop or start a restaurant! It is likely that someone would already rush for a dragon and offer some end items on sale, as well as any players that are managing their fresh restaurants would be in need of various crops and highly demanded ingredients.
 
 Good mid-game goals:
 - Affecting your town infrastructure, placing down roads, buildings, structures and alike!
