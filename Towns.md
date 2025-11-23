@@ -14,7 +14,7 @@ Highly futuristic town, making use of many anti-gravity technology, all focused 
 Medieval hideaway, a perfect spot for building the most vanilla integrated style of medieval architecture, focused around basic kinetic technology, magic and dragons.
 
 ### Northcrest Port
-A port town, independent of other towns, and highly against any actions that affect the environment badly. Ships from their ports have a direct winds that with ease could drag your ship towards Crestwaves, underwater, magical town, lived and prospered by corals.
+A port town, independent of other towns, and highly against any actions that affect the environment badly. Ships from their ports have direct winds that with ease could drag your ship towards Crestwaves, underwater, magical town, lived and prospered by corals.
 
 ### Gateway
 Optional town - focused around The Nether. In case where players would want to create a main central nether portal, away from everything else, The Gateway town would be a village town corrupted in the nether matter that sprawled out of the portal upon opening, and without mercy, continously infects nearby area.
