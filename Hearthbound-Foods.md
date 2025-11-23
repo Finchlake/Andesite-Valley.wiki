@@ -18,7 +18,7 @@ Here are the procedures that can be done with the tea leaves on a tea rack:
 - Drying - Simply placing the leaves on a tea rack without additional conditions. Best way to ensure regular drying is blocking the sun access, no campfire under the rack and no water under the rack.
 - Campfire drying - Placing the leaves on a tea rack with a campfire under it. Best way to ensure campfire drying is blocking the sun access. 
 - Rolling - Crouching, holding the leaves in your main hand and a stick in your off hand, holding the right click.
-- Yellowing - Placing the leaves on a tea rack covered with cloth, above a campfire. This procedure is restricted to yellow tea production. To cover the tea rack with cloth, right click the tea rack with white wool.
+- Yellowing - Placing the leaves on a tea rack covered with cloth, above a campfire. This procedure is restricted to yellow tea production. To cover the tea rack with cloth, right click it with white wool.
 - Sun-drying - Placing the leaves on a tea rack exposed to sunlight. This procedure is restricted to red tea production.
 - Fermenting - Placing the leaves on a tea rack placed right above a water source block. This procedure is restricted to red tea production.
 
