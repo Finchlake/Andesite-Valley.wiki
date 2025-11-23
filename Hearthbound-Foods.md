@@ -1,7 +1,7 @@
 # Hearthbound Foods
 And sometimes related to as "highly demanded foods", are 4 food items that are added in Hearthbound: Cinnamon, Cheese, Maple Syrup and Tea.
 
-Those items use chances are heavily increased in the [lavender gates](url), and combined with their obtain methods that are usually tough to automate, it makes these items a good trading ground for players.
+Those items use chances are heavily increased in the [lavender gates](Hearthbound-Utility-Blocks), and combined with their obtain methods that are usually tough to automate, it makes these items a good trading ground for players.
 
 ### Cinnamon
 Cinnamon trees could be found in jungle environments, from where they could be easily brought back home. In order to obtain the sought after cinnamon powder, you have to regularly stripe the cinnamon bark off with an axe, and grind it in the mortar and pestle. However, if your yield demands are high, take notice of the cinnamon log's unusual growth stages. When reaching the stage in which the cinnamon bark is ready for stripping, the log could still ripen further. The longer it stays unbothered in this stage, the longer it will take for the bark to grow back after stripping. So if your cinnamon needs are very high and you want to assure the quicker growth time, make sure you harvest the bark when it's fresh, as soon as it's ready.
@@ -10,7 +10,7 @@ Cheese is undeniably the easiest the get, but the longest to process. To start, 
 ### Maple syrup
 Maple Syrup messes with automation a lot because of the use tappers and bottles, let's get through all the steps. First you would need a tapper, crafted from sticks and copper ingots, and access to maple trees. Once you've got that covered you can place the tappers on maple log's bark. Take notice that having more than one tapper placed on a single log block, heavily slows down the syrup collection. To start collecting the syrup, simply put a glass bottle into the tapper and wait! The syrup should be ready after a few minutes.
 ### Tea
-Tea is definitely the most demanded ingredient, as the [lavender gate's](url) guests would often ask for some specific tea type along with their food, and it's refining process is also filled with a lot of branches. It could sometimes be a bit confusing so let's break the tea production into simple steps.
+Tea is definitely the most demanded ingredient, as the [lavender gate's](Hearthbound-Utility-Blocks) guests would often ask for some specific tea type along with their food, and it's refining process is also filled with a lot of branches. It could sometimes be a bit confusing so let's break the tea production into simple steps.
 Find the tea bushes. They are easily found in the wild bushes mixed up with other crops.
 Place down the bushes, and once they are ready for harvest, hold the right click on them with an empty hand to start plucking the leaves. Tea leaves need good care!
 Upon obtaining the leaves, branching choices in drying on a tea rack start to appear, and choosing different ones could lead you into obtaining different tea types.
