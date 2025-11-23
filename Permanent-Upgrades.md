@@ -25,5 +25,24 @@ Permanent benefits are:
 
 ### Town community awards
 
-Through doing community work in town, like building houses, flats, parks, playgrounds, organizing events, and other activities that make the town grow, server admin might award you with community influence points, that along with money, are needed to purchase town community awards for yourself. They are special trophy items, that also grant you permanent upgrades. Here's a list of them:
-- 
+Through doing community work in town, like building houses, flats, parks, playgrounds, organizing events, and other activities that make the town grow, server admin might award you with community influence points, that along with money, are needed to purchase town community awards for yourself. They are special trophy items, that also grant you permanent upgrades. Every award costs 25 community influence points, and 10 suns. Here's a list of them:
+- Founder's Crest
++ 5 hearts
+- Greenkeeper's Mark
+Regeneration I
+- Builder's Keystone
++2 block reach distance
+- Artisan's Seal
+Haste I
+- Seafarer's Knot
+Conduit Power I
+- Warden's Laurel
+Resistance I 
+- Community Beacon
+Bigger run speed
+- Merchant's Ledger
++1 cog per fae mite
+- Watcher's Lantern
+Night Vision
+- Pioneer's Focus
+Strength I
