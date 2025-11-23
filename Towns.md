@@ -4,7 +4,7 @@ The core idea of Andesite Valley is building a town together. There are a few re
 A town where everyone initially spawns in. It is a modern town on a forced flat surface, busy with houses, flats, shops, restaurants, community projects and more!
 
 ### Brassville
-Post-modern, dystopian landscape town, highly affected by radiation and arguably safe activities of a local giant corporation.
+Post-modern, industrial hellscape, highly affected by radiation and arguably safe activities of a local giant corporation.
 
 ### Quartzland
 Highly futuristic town, making use of many anti-gravity technology, all focused on buildings made in quartz, most of the colors seen being white, orange, yellow and purple.
