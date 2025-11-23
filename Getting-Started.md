@@ -18,10 +18,10 @@ Good mid-game goals:
 - Building up a shop and offering trades to other players.
 - Bringing the town into life with [trader mists](Hearthbound-Utility-Blocks).
 ### End-game
-While game is far from ending at that stage of course, after reaching that stage you could start to feel a need for maxing out, or turning a full focus on building. While there are a few additions that spruce up the end-game like [prestige levels](url) or [town community awards](url), this stage's main focus is on building.
+While game is far from ending at that stage of course, after reaching that stage you could start to feel a need for maxing out, or turning a full focus on building. While there are a few additions that spruce up the end-game like [prestige levels](Permanent-Upgrades) or [town community awards](Permanent-Upgrades), this stage's main focus is on building.
 
 Good end-game goals:
-- Reaching out for [prestige levels](url) or [town community awards](url).
+- Reaching out for [prestige levels](Permanent-Upgrades) or [town community awards](Permanent-Upgrades).
 - Branching out the town, planning bigger infrastructure projects.
 - Organizing events for other players.
 - Maxing out the equipment.
