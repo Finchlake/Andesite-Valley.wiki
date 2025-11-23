@@ -25,8 +25,8 @@ Here are the procedures that can be done with the tea leaves on a tea rack:
 While it is advised to experiment and find out for yourself what drying procedures result in which types, you might just not be into guessing, so here's the whole list!
 
 - White Tea - Fresh leaves → Drying → Right clicking the campfire.
-- Green Tea → Fresh leaves → Drying → Campfire drying → Right clicking the campfire.
-- Black Tea → Fresh leaves → Drying → Rolling → Drying → Right clicking the campfire.
-- Oolong Tea → Fresh leaves → Drying → Rolling → Drying → Campfire drying → Right clicking the campfire.
-- Yellow Tea → Fresh leaves → Drying → Campfire drying → Yellowing → Right clicking the campfire.
-- Red Tea → Fresh leaves → Drying → Campfire drying → Sun-drying → Fermenting → Right clicking the campfire.
+- Green Tea - Fresh leaves → Drying → Campfire drying → Right clicking the campfire.
+- Black Tea - Fresh leaves → Drying → Rolling → Drying → Right clicking the campfire.
+- Oolong Tea - Fresh leaves → Drying → Rolling → Drying → Campfire drying → Right clicking the campfire.
+- Yellow Tea - Fresh leaves → Drying → Campfire drying → Yellowing → Right clicking the campfire.
+- Red Tea - Fresh leaves → Drying → Campfire drying → Sun-drying → Fermenting → Right clicking the campfire.
