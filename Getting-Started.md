@@ -1,5 +1,5 @@
 ### Early-game
-When starting the game, Andesite Valley's core gameplay doesn't stretch too far from vanilla, however with the use of mods such as Create or Farmer's Delight, those early game stages could feel much less tedious! There is a ton of food to find everywhere, as well as many new structures with a lots of mechanical components, all free to take!
+When starting the game, Andesite Valley's core gameplay doesn't stretch too far from vanilla, however with the use of mods such as Create or Farmer's Delight, those early game stages could feel much less tedious! There is a ton of food to find everywhere, as well as many new structures with lots of mechanical components, all free to take!
 
 Good early game goals:
 - Settle yourself a nice home in one of the [towns](towns).
