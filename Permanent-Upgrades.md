@@ -10,11 +10,11 @@ These upgrades are internally connected with the restaurant management system an
 - V - Hearthbound Soul
 
 Requirements for those levels are as following:
-- I - 20% of all food, made at least one; 100 Fae Mites served
-- II - 40% of all food, made at least one; 250 Fae Mites served
-- III - 60% of all food, made at least one; 450 Fae Mites served
-- IV - 80% of all food, made at least one; 700 Fae Mites served
-- V - 100% of all food, made at least one; 1000 Fae Mites served
+- I - 20% of all food, made at least once; 100 Fae Mites served
+- II - 40% of all food, made at least once; 250 Fae Mites served
+- III - 60% of all food, made at least once; 450 Fae Mites served
+- IV - 80% of all food, made at least once; 700 Fae Mites served
+- V - 100% of all food, made at least once; 1000 Fae Mites served
 
 Permanent benefits are:
 - I - Faster walking while sneaking
